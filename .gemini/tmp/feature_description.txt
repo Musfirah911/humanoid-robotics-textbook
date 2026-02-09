@@ -1,0 +1,29 @@
+Project: Physical AI & Humanoid Robotics Textbook
+Module: Module 2 – The Digital Twin (Gazebo & Unity)
+
+Create:
+- Content architecture sketch for Module 2
+- Chapter-wise section structure
+- Writing and research approach
+- Quality validation and review checks
+
+Decisions needing documentation:
+- Chapter ordering and progression logic
+- Depth of physics theory vs applied explanation
+- Separation of Gazebo and Unity responsibilities
+- Level of sensor simulation detail appropriate for textbook
+- Tradeoff between conceptual clarity and technical rigor
+
+Testing strategy:
+- Validate each chapter against Module 2 success criteria
+- Ensure conceptual continuity with Module 1
+- Check chapter completeness and logical flow
+- Verify Markdown structure renders correctly in Docusaurus
+- Confirm terminology consistency across chapters
+
+Technical details:
+- Platform: Docusaurus (Markdown-based book)
+- Follow Constitution-defined standards and tone
+- Use research-concurrent approach (research while writing)
+- Organize work by phases:
+  Research → Conceptual Foundation → Technical Explanation → Synthesis

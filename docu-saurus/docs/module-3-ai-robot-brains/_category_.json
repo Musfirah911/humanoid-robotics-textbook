@@ -1,0 +1,9 @@
+{
+  "label": "Module 3: AI for Robot Brains (NVIDIA Isaac Sim)",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "title": "Module 3: AI for Robot Brains",
+    "description": "Explore the integration of AI with robot simulation using NVIDIA Isaac Sim."
+  }
+}

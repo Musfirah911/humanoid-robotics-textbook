@@ -1,0 +1,72 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Humanoid Robotics Textbook RAG Chatbot API",
+    "version": "1.0.0",
+    "description": "API for the Retrieval-Augmented Generation (RAG) chatbot embedded in the technical book."
+  },
+  "paths": {
+    "/chat": {
+      "post": {
+        "summary": "Send a message to the chatbot",
+        "operationId": "chat_with_bot",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "message": {
+                    "type": "string",
+                    "description": "The user's message."
+                  },
+                  "session_id": {
+                    "type": "string",
+                    "format": "uuid",
+                    "description": "Optional session ID to maintain conversation history."
+                  }
+                },
+                "required": ["message"]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful response from the chatbot.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "response": {
+                      "type": "string",
+                      "description": "The chatbot's reply."
+                    },
+                    "session_id": {
+                      "type": "string",
+                      "format": "uuid",
+                      "description": "The session ID for the conversation."
+                    },
+                    "sources": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "chapter": {"type": "string"},
+                          "section": {"type": "string"}
+                        }
+                      },
+                      "description": "List of source sections from the book used to generate the response."
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
